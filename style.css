@@ -1,0 +1,22 @@
+h1 { color: white; }
+p { color: ##E65730;
+    }
+h2 {
+  color: black;
+  border: solid 5px #6495ED;
+  text-align: center;
+}
+.gura{
+  background: linear-gradient(to right , #38a092 , #fdbf3b);
+}
+.copy{
+    text-align: center;
+}
+body{
+    background:# F5F5F5;
+}
+.icon{
+    position: fixed;
+    right: 40px;
+    bottom: 120px;
+}
