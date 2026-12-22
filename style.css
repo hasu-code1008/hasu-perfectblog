@@ -20,9 +20,8 @@ body{
     right: 40px;
     bottom: 120px;
 }
-.murecho-<uniquifier> {
-  font-family: "Murecho", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
+.hachi-maru-pop-regular {
+  font-family: "Hachi Maru Pop", cursive;
+  font-weight: 400;
   font-style: normal;
 }
