@@ -20,3 +20,9 @@ body{
     right: 40px;
     bottom: 120px;
 }
+.murecho-<uniquifier> {
+  font-family: "Murecho", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
